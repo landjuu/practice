@@ -4,11 +4,11 @@ project(practice)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(practice
+        models/Person.h
+        src/Person.cpp
         src/main.cpp
         models/Menu.h
         src/Menu.cpp
-        src/Person.cpp
-        models/Person.h
         src/Consultation.cpp
         src/Examination.cpp
         models/Examination.h
