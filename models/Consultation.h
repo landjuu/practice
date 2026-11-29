@@ -1,7 +1,7 @@
 #ifndef PRACTICE_CONSULTATION_H
 #define PRACTICE_CONSULTATION_H
 #include "Person.h"
-class Consultation {
+class Consultation : public Stage {
 public:
     std::string complaints;
     std::string diagnosis;

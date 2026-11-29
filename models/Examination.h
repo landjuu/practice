@@ -7,7 +7,7 @@ struct Exam {
     bool done;
 };
 
-class Examination {
+class Examination : public Stage {
 public:
     std::vector<Exam> exams;
     bool examOk;

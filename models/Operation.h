@@ -21,7 +21,7 @@ struct Resources {
     Resources();
 };
 
-class Preparation {
+class Preparation : public Stage {
 private:
     Resources* resources;
 public:
@@ -40,7 +40,7 @@ public:
     std::string check() const;
 };
 
-class Operation {
+class Operation : public Stage {
 public:
     bool operationDone;
     std::string surgeonName;
