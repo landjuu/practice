@@ -10,7 +10,6 @@ add_executable(practice
         src/Person.cpp
         models/Person.h
         src/Consultation.cpp
-        models/Consultation.h
         src/Examination.cpp
         models/Examination.h
         src/Operation.cpp
@@ -18,4 +17,5 @@ add_executable(practice
         src/PostoperativeObservation.cpp
         models/PostoperativeObservation.h
         src/Extract.cpp
-        models/Extract.h)
+        models/Extract.h
+        models/Consultation.h)
