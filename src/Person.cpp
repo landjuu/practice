@@ -33,7 +33,7 @@ int64_t askInt64(std::string question) {
     }
 }
 
-bool askBool(std::string question) {
+bool askYes(std::string question) {
     std::string line = ask(question + "y/n: ");
     return line == "y" || line == "Y" || line == "n" || line == "N";
 }
