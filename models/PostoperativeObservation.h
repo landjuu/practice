@@ -1,0 +1,13 @@
+//
+// Created by User on 29.11.2026.
+//
+
+#ifndef PRACTICE_POSTOPERATIVEOBSERVATION_H
+#define PRACTICE_POSTOPERATIVEOBSERVATION_H
+
+
+class PostoperativeObservation {
+};
+
+
+#endif //PRACTICE_POSTOPERATIVEOBSERVATION_H
