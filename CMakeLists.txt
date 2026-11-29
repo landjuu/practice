@@ -3,4 +3,19 @@ project(practice)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(practice main.cpp)
+add_executable(practice
+        src/main.cpp
+        models/Menu.h
+        src/Menu.cpp
+        src/Person.cpp
+        models/Person.h
+        src/Consultation.cpp
+        models/Consultation.h
+        src/Examination.cpp
+        models/Examination.h
+        src/Operation.cpp
+        models/Operation.h
+        src/PostoperativeObservation.cpp
+        models/PostoperativeObservation.h
+        src/Extract.cpp
+        models/Extract.h)
