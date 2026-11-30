@@ -19,10 +19,10 @@ bool Examination::allDone() const {
 
 void Examination::run() {
     for (size_t i = 0; i < exams.size(); i++) {
-        exams[i].done = askYes("Examination completed '" + exams[i].name + "'?");
+        exams[i].done = askYes("Examination completed '" + exams[i].name + "'? ");
     }
     if (allDone()) {
-        examOk = askYes("Are the results acceptable for the operation?");
+        examOk = askYes("Are the results acceptable for the operation? ");
     }
 }
 

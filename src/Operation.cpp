@@ -81,7 +81,7 @@ void Preparation::run() {
     checklistDone = askYes("Has the preparation checklist been completed?");
 
     if (slot < 0) {
-        int32_t newSlot = askInt32("Time of operation (hour, 0–23): ");
+        int32_t newSlot = askInt32("Time of operation (hour, 0-23): ");
         if (newSlot < 0 || newSlot > 23) {
             std::cout << "Invalid hour: enter a number from 0 to 23" << newSlot << std::endl;
         } else if (bookResources(newSlot)) {
@@ -94,7 +94,7 @@ void Preparation::run() {
 
 std::string Preparation::check() const {
     if (!consent) { return "no signed patient consent"; }
-    if (!anesthesiologist) { return "no anesthesiologist's assessment"; }
+    if (!anesthesiaOk) { return "no anesthesiologist's assessment"; }
     if (!checklistDone) { return "preparation checklist not completed"; }
     if (slot <0) { return "the surgeon, anesthesiologist, and operating room have not been booked"; }
     return "";
@@ -105,7 +105,7 @@ Operation::Operation() {
 }
 
 void Operation::run() {
-    std::cout << "The operation is performed: " << roomName << ", surgeon" << surgeonName << std::endl;
+    std::cout << "The operation is performed: " << roomName << ", surgeon " << surgeonName << std::endl;
     operationDone = true;
 }
 

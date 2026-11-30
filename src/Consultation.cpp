@@ -5,8 +5,8 @@ Consultation::Consultation() {
 }
 
 void Consultation::run() {
-    std::string complaints = ask("Patient's complaints: ");
-    std::string diagnosis = ask("Preliminary diagnosis: ");
+    complaints = ask("Patient's complaints: ");
+    diagnosis = ask("Preliminary diagnosis: ");
     surgeryIndicated = askYes("Is surgery indicated?: ");
 }
 

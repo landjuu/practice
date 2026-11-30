@@ -17,7 +17,7 @@ void PostoperativeObservation::run() {
     VitalRecords v;
     v.pulse = askInt32("Pulse: ");
     v.pressure = askInt32("Systolic pressure: ");
-    v.temperature = askInt32("Temperature: ");
+    v.temperature = askDouble("Temperature: ");
     vitals.push_back(v);
     complication = askYes("Are there any complications?");
 }

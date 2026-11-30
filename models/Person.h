@@ -8,6 +8,7 @@
 std::string ask(std::string question);
 int32_t askInt32(std::string question);
 int64_t askInt64(std::string question);
+double askDouble(std::string question);
 bool askYes(std::string question);
 
 class Stage {

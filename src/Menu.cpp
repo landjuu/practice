@@ -98,7 +98,7 @@ void Menu::newCase() {
     int32_t age = askInt32("Age: ");
     int32_t urgency = askInt32("Urgency (0 planned, 1 urgent, 2 emergency): ");
 
-    if (name == "" || age <= 0 || urgency < 0 || urgency > 0) {
+    if (name == "" || age <= 0 || urgency < 0 || urgency > 2) {
         std::cout << "incorrect data" << std::endl;
         return;
     };

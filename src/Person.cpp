@@ -11,7 +11,19 @@ std::string ask(std::string question) {
     return line;
 }
 
+
 int32_t askInt32(std::string question) {
+    while (true) {
+        std::string line = ask(question);
+        try {
+            return std::stoi(line);
+        } catch (...) {
+            std::cout << "Enter a number" << std::endl;
+        }
+    }
+}
+
+double askDouble(std::string question) {
     while (true) {
         std::string line = ask(question);
         try {
@@ -34,8 +46,8 @@ int64_t askInt64(std::string question) {
 }
 
 bool askYes(std::string question) {
-    std::string line = ask(question + "y/n: ");
-    return line == "y" || line == "Y" || line == "n" || line == "N";
+    std::string line = ask(question + "Yes/No: ");
+    return line == "yes" || line == "Yes";
 }
 
 bool Schedule::isFree(int slot) const {
